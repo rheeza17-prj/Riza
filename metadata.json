@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Laporan Kegiatan",
+  "description": "Aplikasi pelaporan kegiatan harian anggota dengan output ekspor file Excel sesuai dengan template standar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
